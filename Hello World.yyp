@@ -35,8 +35,11 @@
   },
   "name":"Hello World",
   "resources":[
+    {"id":{"name":"ObjColetavel","path":"objects/ObjColetavel/ObjColetavel.yy",},},
     {"id":{"name":"ObjPlayer","path":"objects/ObjPlayer/ObjPlayer.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"Sprite4","path":"sprites/Sprite4/Sprite4.yy",},},
+    {"id":{"name":"SprItemColetavel","path":"sprites/SprItemColetavel/SprItemColetavel.yy",},},
     {"id":{"name":"SprPlayer","path":"sprites/SprPlayer/SprPlayer.yy",},},
     {"id":{"name":"SprPlayerAndando","path":"sprites/SprPlayerAndando/SprPlayerAndando.yy",},},
   ],
